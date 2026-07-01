@@ -1,0 +1,10 @@
+1,OOP,3,101,cs
+2,DSA,3,103,cs
+3,DBMS,3,105,cs
+4,OS,3,107,cs
+5,Networks,3,108,cs
+6,SE,3,104,se
+7,WebDev,3,106,se
+8,AI,3,109,se
+9,Compiler,3,110,cs
+10,Calculus,3,102,cs

@@ -1,0 +1,10 @@
+101,Dr.Ahmad,35,Male,cs
+102,Dr.Fatima,32,Female,cs
+103,Dr.Khan,38,Male,cs
+104,Dr.Malik,40,Male,se
+105,Dr.Syed,36,Male,cs
+106,Dr.Shah,34,Female,se
+107,Dr.Rashid,39,Male,cs
+108,Dr.Butt,33,Female,cs
+109,Dr.Hussain,37,Male,se
+110,Dr.Baqi,41,Male,cs
